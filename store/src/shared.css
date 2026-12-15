@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=block');
+
+:root {
+  --bg: #f4f4fa;
+  --text: #1c1c28;
+  --muted: #5d5d72;
+  --brand-top: #5b5bf0;
+  --brand-bottom: #3f3fc8;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+}
+
+kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.35em;
+  height: 1.35em;
+  margin: 0 0.08em;
+  padding: 0 0.25em;
+  border-radius: 0.22em;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px #d5d5e3,
+    0 0.08em 0 1px #c4c4d6;
+  font: inherit;
+  font-size: 0.9em;
+  vertical-align: 0.05em;
+}
+
+/* Lecteur vidéo : image du film + vrai badge de l'extension (content.css). */
+.player {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: #000;
+  box-shadow: 0 24px 60px rgba(28, 28, 60, 0.22);
+}
+
+.player img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.credit {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.brand {
+  background: linear-gradient(var(--brand-top), var(--brand-bottom));
+  color: #fff;
+}

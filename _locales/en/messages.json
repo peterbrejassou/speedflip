@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "SpeedFlip – Video Speed Shortcuts"
+  },
+  "extShortName": {
+    "message": "SpeedFlip"
+  },
+  "extDescription": {
+    "message": "Instantly switch video playback speed with a single keystroke."
+  },
+  "siteEnabledOn": {
+    "message": "Enabled on"
+  },
+  "shortcutTitle": {
+    "message": "Shortcut"
+  },
+  "shortcutHelp": {
+    "message": "Press this key while watching a video to switch to the speed below. Press it again to go back."
+  },
+  "shortcutChange": {
+    "message": "Change"
+  },
+  "shortcutListening": {
+    "message": "Press a key…"
+  },
+  "shortcutCancelHint": {
+    "message": "Esc"
+  },
+  "shortcutModifierHint": {
+    "message": "Choose a single key, without Shift, Ctrl, Alt or Cmd."
+  },
+  "shortcutConflict": {
+    "message": "Video players like YouTube already use this key. SpeedFlip will take it over on pages with a video."
+  },
+  "keySpace": {
+    "message": "Space"
+  },
+  "speedTitle": {
+    "message": "Speed"
+  },
+  "badgeTitle": {
+    "message": "Badge"
+  },
+  "badgeHelp": {
+    "message": "Shows the speed on the video."
+  },
+  "badgeTopLeft": {
+    "message": "Top left"
+  },
+  "badgeTopRight": {
+    "message": "Top right"
+  },
+  "badgeBottomLeft": {
+    "message": "Bottom left"
+  },
+  "badgeBottomRight": {
+    "message": "Bottom right"
+  },
+  "badgeOff": {
+    "message": "None"
+  }
+}

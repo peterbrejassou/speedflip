@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="shared.css" />
+    <link rel="stylesheet" href="content.css" />
+    <style>
+      body {
+        width: 1280px;
+        height: 800px;
+        display: grid;
+        justify-items: center;
+        align-content: start;
+        padding-top: 56px;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 48px;
+      }
+
+      .lead {
+        margin-top: 14px;
+        color: var(--muted);
+        font-size: 20px;
+      }
+
+      /* Lecteur de 600 px agrandi 1,55× : le badge garde ses proportions réelles. */
+      .player {
+        width: 600px;
+        aspect-ratio: 16 / 9;
+        margin-top: 26px;
+        zoom: 1.55;
+      }
+
+      .credit {
+        position: absolute;
+        bottom: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 data-text="shot1Title"></h1>
+    <p class="lead" data-text="shot1Text"></p>
+    <div class="player">
+      <img src="assets/bunny-flowers.jpg" alt="" />
+      <div id="speedflip-indicator" data-host="youtube" data-pos="top-right" data-visible>×2</div>
+    </div>
+    <p class="credit" data-text="credit"></p>
+    <script src="strings.js"></script>
+  </body>
+</html>

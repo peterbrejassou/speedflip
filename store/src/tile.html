@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="shared.css" />
+    <style>
+      body {
+        width: 440px;
+        height: 280px;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 14px;
+        text-align: center;
+      }
+
+      .name {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .tagline {
+        max-width: 340px;
+        font-size: 17px;
+        line-height: 1.4;
+        opacity: 0.85;
+      }
+    </style>
+  </head>
+  <body class="brand">
+    <div class="name">
+      <svg width="46" height="46" viewBox="32 38 66 52" aria-hidden="true">
+        <g fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round">
+          <path d="M36 42 L62 64 L36 86 Z" />
+          <path d="M66 42 L92 64 L66 86 Z" />
+        </g>
+      </svg>
+      SpeedFlip
+    </div>
+    <p class="tagline" data-text="tagline"></p>
+    <script src="strings.js"></script>
+  </body>
+</html>

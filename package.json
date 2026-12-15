@@ -1,0 +1,8 @@
+{
+  "name": "speedflip",
+  "private": true,
+  "scripts": {
+    "package": "bash scripts/package.sh",
+    "store-assets": "bash scripts/render-store-assets.sh"
+  }
+}

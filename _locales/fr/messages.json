@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "SpeedFlip – Video Speed Shortcuts"
+  },
+  "extShortName": {
+    "message": "SpeedFlip"
+  },
+  "extDescription": {
+    "message": "Changez la vitesse de lecture des vidéos d'une seule touche."
+  },
+  "siteEnabledOn": {
+    "message": "Actif sur"
+  },
+  "shortcutTitle": {
+    "message": "Raccourci"
+  },
+  "shortcutHelp": {
+    "message": "Appuyez sur cette touche pendant une vidéo pour passer à la vitesse ci-dessous. Appuyez de nouveau pour revenir à la vitesse d'avant."
+  },
+  "shortcutChange": {
+    "message": "Modifier"
+  },
+  "shortcutListening": {
+    "message": "Appuyez sur une touche…"
+  },
+  "shortcutCancelHint": {
+    "message": "Échap"
+  },
+  "shortcutModifierHint": {
+    "message": "Choisissez une touche seule, sans Maj, Ctrl, Alt ni Cmd."
+  },
+  "shortcutConflict": {
+    "message": "Les lecteurs vidéo comme YouTube utilisent déjà cette touche. SpeedFlip la remplacera sur les pages avec une vidéo."
+  },
+  "keySpace": {
+    "message": "Espace"
+  },
+  "speedTitle": {
+    "message": "Vitesse"
+  },
+  "badgeTitle": {
+    "message": "Badge"
+  },
+  "badgeHelp": {
+    "message": "Affiche la vitesse sur la vidéo."
+  },
+  "badgeTopLeft": {
+    "message": "En haut à gauche"
+  },
+  "badgeTopRight": {
+    "message": "En haut à droite"
+  },
+  "badgeBottomLeft": {
+    "message": "En bas à gauche"
+  },
+  "badgeBottomRight": {
+    "message": "En bas à droite"
+  },
+  "badgeOff": {
+    "message": "Aucun"
+  }
+}

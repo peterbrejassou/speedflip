@@ -1,0 +1,59 @@
+/* Badge affiché sur la vidéo. Injecté par Chrome (pas de souci de CSP).
+   `all: initial` isole le badge des styles de la page. */
+
+#speedflip-indicator {
+  all: initial;
+  position: fixed;
+  z-index: 2147483647;
+  display: block;
+  box-sizing: border-box;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font: 600 16px/1.2 Arial, sans-serif;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s, visibility 0.15s, bottom 0.2s;
+}
+
+#speedflip-indicator[data-visible] {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* YouTube : positionné dans le lecteur. */
+
+#speedflip-indicator[data-host='youtube'] {
+  position: absolute;
+}
+
+#speedflip-indicator[data-host='youtube'][data-pos^='top'] {
+  top: 12px;
+}
+
+/* En bas, le badge se place au-dessus de la barre de contrôles,
+   puis redescend quand elle se masque. */
+#speedflip-indicator[data-host='youtube'][data-pos^='bottom'] {
+  bottom: 64px;
+}
+
+.html5-video-player.ytp-autohide > #speedflip-indicator[data-host='youtube'][data-pos^='bottom'] {
+  bottom: 12px;
+}
+
+#speedflip-indicator[data-host='youtube'][data-pos$='left'] {
+  left: 12px;
+}
+
+#speedflip-indicator[data-host='youtube'][data-pos$='right'] {
+  right: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #speedflip-indicator {
+    transition: none;
+  }
+}

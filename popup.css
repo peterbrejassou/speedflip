@@ -1,0 +1,253 @@
+:root {
+  --bg: #ffffff;
+  --surface: #f2f2f7;
+  --surface-hover: #e7e7f0;
+  --text: #1c1c28;
+  --muted: #6b6b80;
+  --warning: #9a5800;
+  --accent: #4b4bdc;
+  --accent-text: #ffffff;
+  --radius: 10px;
+  --inset: 3px;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e1e24;
+    --surface: #2b2b33;
+    --surface-hover: #36363f;
+    --text: #f2f2f7;
+    --muted: #a0a0b0;
+    --warning: #f2b354;
+    --accent: #6b6bf5;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 300px;
+  margin: 0;
+  padding: 16px;
+  display: grid;
+  gap: 20px;
+  background: var(--bg);
+  color: var(--text);
+  font: 13px/1.45 system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.section {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+h2,
+legend {
+  margin: 0 0 4px;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.help {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+legend + .segmented {
+  margin-top: 8px;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Activation sur le site courant */
+
+.site {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.site-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.switch {
+  appearance: none;
+  flex: none;
+  position: relative;
+  width: 36px;
+  height: 20px;
+  margin: 0;
+  border-radius: 10px;
+  background: var(--surface-hover);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+/* Pastille : rayon du rail moins l'écart de 2px. */
+.switch::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s;
+}
+
+.switch:checked {
+  background: var(--accent);
+}
+
+.switch:checked::before {
+  transform: translateX(16px);
+}
+
+/* Bouton de capture de la touche */
+
+.key {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--surface);
+  text-align: left;
+}
+
+.key:hover {
+  background: var(--surface-hover);
+}
+
+.key-label,
+.key-action {
+  white-space: nowrap;
+}
+
+.key-label {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.key-action {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.key[aria-pressed='true'] {
+  background: var(--bg);
+  box-shadow: inset 0 0 0 2px var(--accent);
+  outline: none;
+}
+
+.key[aria-pressed='true'] .key-label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.note {
+  margin: 8px 0 0;
+  color: var(--warning);
+  font-size: 12px;
+}
+
+.note:empty {
+  display: none;
+}
+
+/* Choix segmentés (vitesse, badge) */
+
+.segmented {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  padding: var(--inset);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.segmented input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.segmented label {
+  min-height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: calc(var(--radius) - var(--inset));
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.segmented label:hover {
+  background: var(--surface-hover);
+}
+
+.segmented input:checked + label {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.segmented input:focus-visible + label {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.segmented svg {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .switch,
+  .switch::before {
+    transition: none;
+  }
+}
