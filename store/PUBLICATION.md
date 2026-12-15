@@ -119,7 +119,7 @@ The shortcut has to work on any website that plays HTML5 video (YouTube, Vimeo, 
 **URL des règles de confidentialité** :
 
 ```text
-https://github.com/peterbrejassou/speedflip/blob/main/store/privacy-policy.md
+https://peterbrejassou.github.io/speedflip/privacy.html
 ```
 
 SpeedFlip ne traite aucune donnée personnelle, donc ce champ n'est pas strictement exigé, mais il rassure les utilisateurs et les examinateurs.

@@ -8,7 +8,7 @@ Chrome extension that switches the video you're watching to a faster speed with 
 - Works on YouTube and on any site that plays HTML5 video, including embedded players.
 - Settings (toolbar icon): shortcut key, fast speed (1.25 to 3), badge position, per-site on/off switch.
 - The key is ignored while typing in a text field.
-- No data collection, no network requests. See the [privacy policy](store/privacy-policy.md).
+- No data collection, no network requests. See the [privacy policy](https://peterbrejassou.github.io/speedflip/privacy.html).
 
 ## Install from source
 
@@ -25,7 +25,8 @@ Chrome extension that switches the video you're watching to a faster speed with 
 | `settings.js` | Defaults shared by the content script and the popup |
 | `background.js` | Injects the content script into open tabs on install and update |
 | `_locales/` | English and French texts |
-| `store/` | Chrome Web Store listing, privacy policy and visuals |
+| `store/` | Chrome Web Store listing and visuals |
+| `docs/` | Privacy policy, published with GitHub Pages |
 
 ## Scripts
 
