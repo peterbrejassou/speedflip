@@ -145,6 +145,7 @@
     }
 
     el.textContent = `×${speedflipFormatRate(video.playbackRate)}`;
+    el.toggleAttribute('data-return', !isFast);
     el.dataset.pos = settings.badge;
 
     // YouTube : on s'accroche au conteneur du lecteur, qui suit la vidéo
